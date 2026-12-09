@@ -1,0 +1,233 @@
+{
+  "variants": [
+    {
+      "finding": "the model as trained",
+      "name": "baseline",
+      "per_fold": [
+        {
+          "average_precision": 0.2423,
+          "fold": 1,
+          "n": 15852,
+          "roc_auc": 0.677
+        },
+        {
+          "average_precision": 0.2382,
+          "fold": 2,
+          "n": 16083,
+          "roc_auc": 0.6743
+        },
+        {
+          "average_precision": 0.2313,
+          "fold": 3,
+          "n": 15888,
+          "roc_auc": 0.674
+        },
+        {
+          "average_precision": 0.2362,
+          "fold": 4,
+          "n": 16059,
+          "roc_auc": 0.6739
+        },
+        {
+          "average_precision": 0.2316,
+          "fold": 5,
+          "n": 15640,
+          "roc_auc": 0.6887
+        }
+      ],
+      "summary": {
+        "average_precision": {
+          "mean": 0.2359,
+          "std": 0.0046
+        },
+        "roc_auc": {
+          "mean": 0.6776,
+          "std": 0.0064
+        }
+      }
+    },
+    {
+      "against_baseline": {
+        "average_precision": {
+          "beats_noise": false,
+          "fold_std": 0.0046,
+          "folds_improved": 3,
+          "gain": 0.0003
+        },
+        "roc_auc": {
+          "beats_noise": false,
+          "fold_std": 0.0068,
+          "folds_improved": 5,
+          "gain": 0.0039
+        }
+      },
+      "finding": "confident misses almost never had an inpatient visit in the prior year",
+      "kept": false,
+      "name": "prior_encounters",
+      "per_fold": [
+        {
+          "average_precision": 0.2425,
+          "fold": 1,
+          "n": 15852,
+          "roc_auc": 0.6812
+        },
+        {
+          "average_precision": 0.2362,
+          "fold": 2,
+          "n": 16083,
+          "roc_auc": 0.6775
+        },
+        {
+          "average_precision": 0.2348,
+          "fold": 3,
+          "n": 15888,
+          "roc_auc": 0.6792
+        },
+        {
+          "average_precision": 0.2339,
+          "fold": 4,
+          "n": 16059,
+          "roc_auc": 0.6764
+        },
+        {
+          "average_precision": 0.2338,
+          "fold": 5,
+          "n": 15640,
+          "roc_auc": 0.6932
+        }
+      ],
+      "summary": {
+        "average_precision": {
+          "mean": 0.2362,
+          "std": 0.0036
+        },
+        "roc_auc": {
+          "mean": 0.6815,
+          "std": 0.0068
+        }
+      }
+    },
+    {
+      "against_baseline": {
+        "average_precision": {
+          "beats_noise": false,
+          "fold_std": 0.0046,
+          "folds_improved": 3,
+          "gain": 0.0009
+        },
+        "roc_auc": {
+          "beats_noise": false,
+          "fold_std": 0.007,
+          "folds_improved": 2,
+          "gain": -0.0001
+        }
+      },
+      "finding": "the readmission rate rises with every bucket of prior inpatient visits",
+      "kept": false,
+      "name": "monotonic_visit_counts",
+      "per_fold": [
+        {
+          "average_precision": 0.239,
+          "fold": 1,
+          "n": 15852,
+          "roc_auc": 0.6749
+        },
+        {
+          "average_precision": 0.2378,
+          "fold": 2,
+          "n": 16083,
+          "roc_auc": 0.6742
+        },
+        {
+          "average_precision": 0.2362,
+          "fold": 3,
+          "n": 15888,
+          "roc_auc": 0.6733
+        },
+        {
+          "average_precision": 0.2378,
+          "fold": 4,
+          "n": 16059,
+          "roc_auc": 0.6754
+        },
+        {
+          "average_precision": 0.2334,
+          "fold": 5,
+          "n": 15640,
+          "roc_auc": 0.6899
+        }
+      ],
+      "summary": {
+        "average_precision": {
+          "mean": 0.2368,
+          "std": 0.0022
+        },
+        "roc_auc": {
+          "mean": 0.6775,
+          "std": 0.007
+        }
+      }
+    },
+    {
+      "against_baseline": {
+        "average_precision": {
+          "beats_noise": false,
+          "fold_std": 0.005,
+          "folds_improved": 0,
+          "gain": -0.0078
+        },
+        "roc_auc": {
+          "beats_noise": false,
+          "fold_std": 0.0064,
+          "folds_improved": 0,
+          "gain": -0.0053
+        }
+      },
+      "finding": "several discharge codes cover fewer than 200 training rows",
+      "kept": false,
+      "name": "discharge_groups",
+      "per_fold": [
+        {
+          "average_precision": 0.2316,
+          "fold": 1,
+          "n": 15852,
+          "roc_auc": 0.6708
+        },
+        {
+          "average_precision": 0.2319,
+          "fold": 2,
+          "n": 16083,
+          "roc_auc": 0.6698
+        },
+        {
+          "average_precision": 0.2293,
+          "fold": 3,
+          "n": 15888,
+          "roc_auc": 0.6693
+        },
+        {
+          "average_precision": 0.2283,
+          "fold": 4,
+          "n": 16059,
+          "roc_auc": 0.669
+        },
+        {
+          "average_precision": 0.2196,
+          "fold": 5,
+          "n": 15640,
+          "roc_auc": 0.6827
+        }
+      ],
+      "summary": {
+        "average_precision": {
+          "mean": 0.2281,
+          "std": 0.005
+        },
+        "roc_auc": {
+          "mean": 0.6723,
+          "std": 0.0058
+        }
+      }
+    }
+  ]
+}

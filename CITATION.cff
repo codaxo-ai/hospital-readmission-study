@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: Predicting 30-day hospital readmission with gradient boosted trees, in Python
+authors:
+  - name: CODAXO
+license: MIT
+url: https://codaxo.ai/en/insights/predicting-hospital-readmission-python/
+date-released: 2026-12-08

@@ -1,0 +1,12 @@
+.venv/
+data/
+out/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.zip
+*.dcm
